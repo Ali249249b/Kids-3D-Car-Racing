@@ -1,0 +1,8 @@
+{
+  "appId": "com.kids.racing.adventure",
+  "appName": "Kids 3D Car Racing",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
